@@ -1,6 +1,6 @@
-# BTC Trader — Informe Mensual 2026-10
+# BTC Trader — Informe Mensual 2026-11
 
-> Generado el 2026-11-01.
+> Generado el 2026-12-02.
 > Paper trading · Estrategia SMA Crossover · BTC/USD.
 
 ---
@@ -9,7 +9,7 @@
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 2026-10-01 → 2026-10-31 |
+| Período | 2026-11-01 → 2026-11-30 |
 | Capital inicial (histórico) | $1,000.00 |
 | Capital inicio de mes | $1,057.64 |
 | Capital fin de mes | $1,057.64 |
@@ -45,8 +45,8 @@
 | Benchmark | Resultado mes | vs Bot |
 |-----------|---------------|--------|
 | Bot BTC Trader | +0.00% (+$0.00) | — |
-| Buy & Hold BTC | -7.60% ($-80.40) · Bot: +0.00% | — |
-| DCA mensual BTC | -7.60% ($-6.33) · Bot: +0.00% | — |
+| Buy & Hold BTC | -22.65% ($-239.55) · Bot: +0.00% | — |
+| DCA mensual BTC | -22.65% ($-18.87) · Bot: +0.00% | — |
 
 ---
 
