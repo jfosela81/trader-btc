@@ -1,6 +1,6 @@
-# BTC Trader — Informe Mensual 2026-11
+# BTC Trader — Informe Mensual 2026-12
 
-> Generado el 2026-12-02.
+> Generado el 2027-01-01.
 > Paper trading · Estrategia SMA Crossover · BTC/USD.
 
 ---
@@ -9,12 +9,12 @@
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 2026-11-01 → 2026-11-30 |
+| Período | 2026-12-01 → 2026-12-31 |
 | Capital inicial (histórico) | $1,000.00 |
 | Capital inicio de mes | $1,057.64 |
-| Capital fin de mes | $1,057.64 |
-| P&L mes | +$0.00 (+0.00%) |
-| P&L acumulado | +$57.64 (+5.76%) |
+| Capital fin de mes | $1,052.75 |
+| P&L mes | $-4.89 (-0.46%) |
+| P&L acumulado | +$52.75 (+5.27%) |
 
 ---
 
@@ -22,13 +22,13 @@
 
 | Métrica | Valor |
 |---------|-------|
-| Trades totales | 0 |
-| Ciclos cerrados (buy→sell) | 0 |
-| Win rate | 0.0% |
-| Profit factor | 0.00 |
-| Max drawdown | $0.00 |
-| Avg win / Avg loss | +$0.00 / +$0.00 |
-| Fees totales pagados | $0.00 |
+| Trades totales | 4 |
+| Ciclos cerrados (buy→sell) | 1 |
+| Win rate | 100.0% |
+| Profit factor | ∞ |
+| Max drawdown | $58.62 |
+| Avg win / Avg loss | +$12.80 / +$0.00 |
+| Fees totales pagados | $2.10 |
 
 ---
 
@@ -36,7 +36,7 @@
 
 | Estrategia | Trades | Win Rate | P&L |
 |-----------|--------|----------|-----|
-| — | — | — | — |
+| SMA Crossover (10/50) | 1 | 100% | +$12.80 |
 
 ---
 
@@ -44,9 +44,9 @@
 
 | Benchmark | Resultado mes | vs Bot |
 |-----------|---------------|--------|
-| Bot BTC Trader | +0.00% (+$0.00) | — |
-| Buy & Hold BTC | -22.65% ($-239.55) · Bot: +0.00% | — |
-| DCA mensual BTC | -22.65% ($-18.87) · Bot: +0.00% | — |
+| Bot BTC Trader | -0.46% ($-4.89) | — |
+| Buy & Hold BTC | -16.10% ($-170.31) · Bot: -0.46% | — |
+| DCA mensual BTC | -16.10% ($-13.42) · Bot: -0.46% | — |
 
 ---
 
